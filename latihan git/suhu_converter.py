@@ -1,3 +1,5 @@
+print("Selamat Datang di Program Konversi Suhu")
+
 
 celcius = int(input('masukan suhu anda dalam celcius: '))
 satuan_suhu =(input('pilih satuan suhu yang anda konversikan (R,F,K): '))
